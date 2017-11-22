@@ -1,1 +1,4 @@
-Insert Class Diagram Here
+# Class Diagram
+
+![](BioWars/UMLDiagrams/diagram_pngs/Class_Diagram.png)
+
