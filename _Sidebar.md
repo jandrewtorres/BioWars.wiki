@@ -6,7 +6,7 @@
 2. [[Activity Diagrams|Activity Diagrams]]
 3. [[State Diagrams|State Diagrams]]
 4. [[Deployment and Component Diagram|Deployment and Component Diagram]]
-5. [[Additional Diagrams|Additional Diagrams]]
+5. [[Additional Diagrams (Use case)|Additional Diagrams]]
 
 # Others
 
