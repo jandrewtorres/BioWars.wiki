@@ -1,7 +1,7 @@
 # Storyboard
 
 ## HTML Storyboard
-[[Link to storyboard]]
+[[Link to storyboard|https://biowars-storyboard.herokuapp.com/index.html]]
 
 ## Storyboard images
 
